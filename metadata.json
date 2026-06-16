@@ -1,0 +1,6 @@
+{
+  "name": "VerifyEd",
+  "description": "An AI-powered media literacy platform that empowers students to analyze claims, detect biases, and build critical thinking skills before sharing digital content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
